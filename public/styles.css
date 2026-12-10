@@ -154,6 +154,9 @@ footer{
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 }
 footer p{margin:0;font-size:12.5px;color:var(--grey-2)}
+footer a{color:var(--white);text-underline-offset:3px;text-decoration-color:var(--line)}
+footer a:visited{color:var(--white)}
+footer a:focus-visible{outline:2px solid var(--white);outline-offset:2px}
 
 /* ── Small screens ───────────────────────────────────── */
 @media (max-width:560px){
