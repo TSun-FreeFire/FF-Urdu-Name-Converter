@@ -126,12 +126,15 @@ See `deploy/nginx.conf.example` for the vhost (`ffurduname.tsunstudio.cyou` → 
 
 ## Design
 
-Minimal black & white, one page. Swiss/typographic direction: the type is
+Minimal black & white. Swiss/typographic direction: the type is
 the design — hairline rules instead of cards, generous negative space, no
 colour, no gradients, no shadows. Palette is strictly `#000`, `#fff` and
 greys. Inter for Latin, Noto Naskh Arabic for Urdu, JetBrains Mono for
-labels and the counter. The page is only: brand line, headline, converter
-(input → nickname → copy), letter-by-letter breakdown, footer.
+labels and the counter. The homepage is: brand line, headline, writer
+(input → nickname → copy), letter-by-letter breakdown, then help content
+below the tool (how-to steps, why typing in-game fails, questions), footer.
+The supporting pages (`/guide`, `/keyboard`, `/names`) reuse the same type
+and hairlines in a prose layout.
 
 ## License
 
